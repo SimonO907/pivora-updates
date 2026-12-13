@@ -1,7 +1,7 @@
 {
-  "version": "0.9.4",
-  "url": "pivora-app-0.9.4.tgz",
-  "sha256": "8f50704d5865173798ff2beefde704e6e37ce188abcc19beb78477bd8155ec81",
-  "notes": "Neu (Pro): KI-Agenten – verbinde Claude, ChatGPT, Gemini, Copilot oder LM Studio mit deinem Journal (Profil-Menü → KI-Agenten). Sprachauswahl überarbeitet.",
+  "version": "0.9.5",
+  "url": "pivora-app-0.9.5.tgz",
+  "sha256": "f038a509d37847c58743012e34d0c478e1ed618c00e8d40a42575a0e73aaf128",
+  "notes": "Neu: KI-Assistent direkt in Pivora – links in der Seitenleiste, über „Fragen“ oben oder mit ⌘K. Er sieht, was du gerade ansiehst (Seite, Zeitraum, Filter, geöffneter Trade), beantwortet einfache Fragen und tiefe Analysen, und Pivora prüft jede Zahl. Einrichtung direkt im Chat mit Claude, ChatGPT, Gemini oder einem lokalen Modell.",
   "date": "2026-12-13"
 }
