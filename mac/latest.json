@@ -1,7 +1,7 @@
 {
-  "version": "0.9.3",
-  "url": "pivora-app-0.9.3.tgz",
-  "sha256": "611b76cc72bbeb2fccb55a95b0b0e93b487ab5130427b3073c966dc26c3dee61",
-  "notes": "Makro-Termine vorerst ausgeblendet.",
-  "date": "2026-12-06"
+  "version": "0.9.4",
+  "url": "pivora-app-0.9.4.tgz",
+  "sha256": "8f50704d5865173798ff2beefde704e6e37ce188abcc19beb78477bd8155ec81",
+  "notes": "Neu (Pro): KI-Agenten – verbinde Claude, ChatGPT, Gemini, Copilot oder LM Studio mit deinem Journal (Profil-Menü → KI-Agenten). Sprachauswahl überarbeitet.",
+  "date": "2026-12-13"
 }
