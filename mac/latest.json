@@ -1,7 +1,7 @@
 {
-  "version": "0.9.5",
-  "url": "pivora-app-0.9.5.tgz",
-  "sha256": "f038a509d37847c58743012e34d0c478e1ed618c00e8d40a42575a0e73aaf128",
-  "notes": "Neu: KI-Assistent direkt in Pivora – links in der Seitenleiste, über „Fragen“ oben oder mit ⌘K. Er sieht, was du gerade ansiehst (Seite, Zeitraum, Filter, geöffneter Trade), beantwortet einfache Fragen und tiefe Analysen, und Pivora prüft jede Zahl. Einrichtung direkt im Chat mit Claude, ChatGPT, Gemini oder einem lokalen Modell.",
-  "date": "2026-12-13"
+  "version": "0.9.6",
+  "url": "pivora-app-0.9.6.tgz",
+  "sha256": "47891f8d2b29ee7ab88d7a7bea14b8c2a83aca6c5582066c3de9607a957bb792",
+  "notes": "Neu: Pivora markiert jeden Trade selbst mit dem, was es erkannt hat – Revenge, Tilt, FOMO, ohne Stop, Hebel hoch, Funding teuer und mehr. Du siehst die Tags in der Trade-Liste (mit Filter) und im Trade-Detail, wo du mit „Stimmt“ oder „Stimmt nicht“ antwortest. Dazu ein Tagesbericht auf dem Dashboard: Ergebnis, erkannte Muster mit ihren Kosten, Gebühren und ein Tipp für den nächsten Handelstag.",
+  "date": "2026-12-15"
 }
