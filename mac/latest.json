@@ -1,7 +1,7 @@
 {
-  "version": "0.9.7",
-  "url": "pivora-app-0.9.7.tgz",
-  "sha256": "bb643c34f9207789fd2daaba180da838e2f4bd54fc3e911e0bad2df8d9a32530",
-  "notes": "Pivora-Score mit Netzdiagramm, neue Karten G/V-Verlauf und Tages-G/V. Stop auf Einstand wird jetzt als abgesichert erkannt statt als entfernt, Take-Profit-Verlauf. KI-Einrichtung mit eigenem Schlüssel und externe KI-Apps entfernt.",
-  "date": "2026-12-17"
+  "version": "0.9.8",
+  "url": "pivora-app-0.9.8.tgz",
+  "sha256": "55fcb5c84833fe5ab4c787c0c46c0d599380cd612b8faf2a9c595320f002824a",
+  "notes": "Charts: Zeichenwerkzeuge (Linien, Zonen, Text), Indikatoren (EMA, SMA, Bollinger, VWAP, RSI, Volumenprofil) und Analyse-Menü mit Levels, Zonen und Setup-Ideen (keine Anlageberatung). Nachgezogener Stop wird jetzt korrekt erkannt.",
+  "date": "2026-12-18"
 }
