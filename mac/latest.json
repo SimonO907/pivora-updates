@@ -1,7 +1,7 @@
 {
-  "version": "0.9.9",
-  "url": "pivora-app-0.9.9.tgz",
-  "sha256": "98d47208640cce2d02df5fd686ae30124645f2780a1cc00185c80a887d9d7be3",
-  "notes": "Chart wie TradingView: Werkzeugleiste mit Trendlinie, Kanal, Fibonacci, Long/Short-Position, Volumenprofil u. a.; Zeichnungen auswählen, ziehen, einfärben, Rückgängig; Mausrad an der Preisskala, Auto/Log; Analyse als Seitenleiste mit schaltbaren Ebenen und Ideen zum Auswählen; Erklärungen zu jedem Indikator.",
+  "version": "0.9.10",
+  "url": "pivora-app-0.9.10.tgz",
+  "sha256": "eddf9feb452c1ba2d0cefcf60c2da144358b066c5936772cc285e2789b8dcbc3",
+  "notes": "Morning Briefing oben im Dashboard: was über Nacht mit deinen Coins passiert ist, Marktlage, Termine von heute und dein letzter Handelstag. Großer Verlust vom Konto wird als Auffälligkeit erkannt. Viele Verbesserungen am Chart.",
   "date": "2026-12-19"
 }
