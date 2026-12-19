@@ -1,7 +1,7 @@
 {
-  "version": "0.9.8",
-  "url": "pivora-app-0.9.8.tgz",
-  "sha256": "55fcb5c84833fe5ab4c787c0c46c0d599380cd612b8faf2a9c595320f002824a",
-  "notes": "Charts: Zeichenwerkzeuge (Linien, Zonen, Text), Indikatoren (EMA, SMA, Bollinger, VWAP, RSI, Volumenprofil) und Analyse-Menü mit Levels, Zonen und Setup-Ideen (keine Anlageberatung). Nachgezogener Stop wird jetzt korrekt erkannt.",
-  "date": "2026-12-18"
+  "version": "0.9.9",
+  "url": "pivora-app-0.9.9.tgz",
+  "sha256": "98d47208640cce2d02df5fd686ae30124645f2780a1cc00185c80a887d9d7be3",
+  "notes": "Chart wie TradingView: Werkzeugleiste mit Trendlinie, Kanal, Fibonacci, Long/Short-Position, Volumenprofil u. a.; Zeichnungen auswählen, ziehen, einfärben, Rückgängig; Mausrad an der Preisskala, Auto/Log; Analyse als Seitenleiste mit schaltbaren Ebenen und Ideen zum Auswählen; Erklärungen zu jedem Indikator.",
+  "date": "2026-12-19"
 }
