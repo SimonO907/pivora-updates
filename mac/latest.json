@@ -1,7 +1,7 @@
 {
-  "version": "0.9.10",
-  "url": "pivora-app-0.9.10.tgz",
-  "sha256": "eddf9feb452c1ba2d0cefcf60c2da144358b066c5936772cc285e2789b8dcbc3",
-  "notes": "Morning Briefing oben im Dashboard: was über Nacht mit deinen Coins passiert ist, Marktlage, Termine von heute und dein letzter Handelstag. Großer Verlust vom Konto wird als Auffälligkeit erkannt. Viele Verbesserungen am Chart.",
-  "date": "2026-12-19"
+  "version": "0.9.11",
+  "url": "pivora-app-0.9.11.tgz",
+  "sha256": "25d29ce1b8acfa7c3aa5dfc09f6ef0c8ad3ff33e3623619f6513634e3fdeb688",
+  "notes": "Neues Design: Dashboard, Trades und Journal aufgeräumt, Kursleiste oben. Notizen gehen nicht mehr verloren. Charts sind vorerst ausgeblendet.",
+  "date": "2026-12-21"
 }
