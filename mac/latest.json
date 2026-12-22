@@ -1,7 +1,7 @@
 {
-  "version": "0.9.11",
-  "url": "pivora-app-0.9.11.tgz",
-  "sha256": "25d29ce1b8acfa7c3aa5dfc09f6ef0c8ad3ff33e3623619f6513634e3fdeb688",
-  "notes": "Neues Design: Dashboard, Trades und Journal aufgeräumt, Kursleiste oben. Notizen gehen nicht mehr verloren. Charts sind vorerst ausgeblendet.",
-  "date": "2026-12-21"
+  "version": "0.9.12",
+  "url": "pivora-app-0.9.12.tgz",
+  "sha256": "2537406aad31933a14e60788b8c427009342e09e6d6ffae13e2f14ece4d10112",
+  "notes": "Morning Briefing steht morgens oben, mit Kacheln und deinem letzten Handelstag auf einen Blick. Klick auf erkannte Muster zeigt genau diese Trades. Coin-Suche direkt in der Kursleiste.",
+  "date": "2026-12-22"
 }
