@@ -1,7 +1,7 @@
 {
-  "version": "0.9.12",
-  "url": "pivora-app-0.9.12.tgz",
-  "sha256": "2537406aad31933a14e60788b8c427009342e09e6d6ffae13e2f14ece4d10112",
-  "notes": "Morning Briefing steht morgens oben, mit Kacheln und deinem letzten Handelstag auf einen Blick. Klick auf erkannte Muster zeigt genau diese Trades. Coin-Suche direkt in der Kursleiste.",
+  "version": "0.9.13",
+  "url": "pivora-app-0.9.13.tgz",
+  "sha256": "08e25d764196d8eb3ce8dff0fafcd4aa6e2cf8dc003ea33d0d0b771d4e1a198e",
+  "notes": "Persönlicher: Begrüßung mit deinem Namen (Vorname im Trading-Profil eintragen) und „Dein Trading-Score“, gemessen an deinen eigenen Zielen. Kennzahlen und Beträge klarer.",
   "date": "2026-12-22"
 }
