@@ -1,7 +1,7 @@
 {
-  "version": "0.9.13",
-  "url": "pivora-app-0.9.13.tgz",
-  "sha256": "08e25d764196d8eb3ce8dff0fafcd4aa6e2cf8dc003ea33d0d0b771d4e1a198e",
-  "notes": "Persönlicher: Begrüßung mit deinem Namen (Vorname im Trading-Profil eintragen) und „Dein Trading-Score“, gemessen an deinen eigenen Zielen. Kennzahlen und Beträge klarer.",
+  "version": "0.9.14",
+  "url": "pivora-app-0.9.14.tgz",
+  "sha256": "8936d8ba2b75f37e1019d848ee02f378e3b31e1d2d1e6194751de7499ec64be0",
+  "notes": "Das Journal führt sich jetzt selbst: Pivora trägt ein, was gut und nicht gut lief, mit Begründung, und fragt nach, wenn es unsicher ist. Revenge, FOMO und Overtrading werden vorsichtiger erkannt; Hebel, Funding und Tilt sind raus. Neu in den Analysen: Was dein Journal zeigt.",
   "date": "2026-12-22"
 }
