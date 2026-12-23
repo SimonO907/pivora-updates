@@ -1,7 +1,7 @@
 {
-  "version": "0.9.15",
-  "url": "pivora-app-0.9.15.tgz",
-  "sha256": "71c34fc9e967b23fc0a7144f28fe7f1977b8f106996f8b45c3ab180219f36804",
-  "notes": "Der Trading-Score sitzt jetzt mittig in seiner Karte, und der Gefühls-Regler im Journal ist klarer und gleitet weich.",
-  "date": "2026-12-22"
+  "version": "0.9.16",
+  "url": "pivora-app-0.9.16.tgz",
+  "sha256": "07a9b0e0e10afc7ba1d25570afa802d7b5524ca3dec02cd2453a58e506243ddd",
+  "notes": "Morning Briefing zeigt den gestrigen Tag erst, wenn alle Trades von der Börse da sind. Trades nach Mitternacht stehen extra. Tagesansicht, Kalender und Tageslimit zählen dieselben Trades.",
+  "date": "2026-12-23"
 }
